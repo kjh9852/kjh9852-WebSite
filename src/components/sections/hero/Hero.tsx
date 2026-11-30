@@ -62,10 +62,10 @@ export default function Hero() {
     <section
       id="main"
       ref={container}
-      className={`${styles.mainTitle} container`}
+      className={`${styles.container} container`}
     >
-      <div className={`${styles.titleAni} titleAni`}>
-        <div className={`${styles.landscape} mainBg`}>
+      <div className={`${styles.heroVisual} heroVisual`}>
+        <div className={styles.landScape}>
           <div className={`${styles.backLight01} light01`}>
             <img src={BackLight01} alt="light01" />
           </div>

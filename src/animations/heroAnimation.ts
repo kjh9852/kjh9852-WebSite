@@ -50,4 +50,9 @@ export const heroAnimation = [
     from: { opacity: 0 },
     to: { opacity: 0.05, ease: 'expo.out', duration: 4, delay: 1.7 },
   },
+  {
+    target: '.heroVisual',
+    from: { autoAlpha: 0 },
+    to: { autoAlpha: 1 },
+  },
 ];
