@@ -24,7 +24,6 @@ export const animationTrigger = [
       scale: 1,
     },
     label: 'backgroundStart',
-    // offset: 0.01,
   },
   {
     target: '.mountainBack02',
@@ -33,7 +32,6 @@ export const animationTrigger = [
       scale: 1,
     },
     label: 'backgroundStart',
-    // offset: 0.01,
   },
   {
     target: '.light01',
@@ -42,7 +40,6 @@ export const animationTrigger = [
       scale: 1,
     },
     label: 'parallaxStart',
-    // offset: 0,
   },
   {
     target: '.light02',
@@ -51,7 +48,6 @@ export const animationTrigger = [
       scale: 1,
     },
     label: 'parallaxStart',
-    // offset: 0,
   },
   {
     target: '.mountainFront01',
@@ -63,7 +59,7 @@ export const animationTrigger = [
       },
     },
     label: 'parallaxStart',
-    // offset: 0,
+
     opacity: 0,
   },
   {
@@ -73,7 +69,6 @@ export const animationTrigger = [
       scale: 1,
     },
     label: 'backgroundStart',
-    // offset: 0.01,
   },
   {
     target: '.moon',
@@ -82,7 +77,6 @@ export const animationTrigger = [
       scale: 0.1,
     },
     label: 'backgroundStart',
-    // offset: 0.01,
   },
   {
     target: '.mountainFill',
@@ -92,7 +86,6 @@ export const animationTrigger = [
       transformOrigin: 'center',
     },
     label: 'parallaxStart',
-    // offset: 0,
   },
   {
     target: '.mountainFill',
@@ -102,23 +95,20 @@ export const animationTrigger = [
       transformOrigin: 'center',
     },
     label: 'parallaxStart',
-    // offset: 0,
   },
   {
     target: '.mountainFill',
     props: {
       autoAlpha: 0,
-      duration: 1, // 원하는 페이드아웃 시간
+      duration: 1,
     },
     label: 'parallaxStart',
-    // offset: 0, // 이전 타이밍에서 얼마나 기다릴지 (원한다면 조절)
   },
   {
-    target: '.titleAni',
+    target: '.heroVisual',
     props: {
       autoAlpha: 0,
     },
     label: 'backgroundStart',
-    // offset: 0.01,
   },
 ];
